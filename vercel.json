@@ -1,5 +1,6 @@
+
 {
   "rewrites": [
-    { "source": "/", "destination": "/vivek_enterprises_quotation.html" }
+    { "source": "/", "destination": "/vivek_enterprises_tax_invoice.html" }
   ]
 }
