@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/vivek_enterprises_quotation.html" }
+  ]
+}
